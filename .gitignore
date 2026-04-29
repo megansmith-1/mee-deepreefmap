@@ -2,6 +2,13 @@
 *.pt
 checkpoints/
 
+# Output directories
+output/
+out*/
+
+# macOS
+.DS_Store
+
 # Video processing
 src/tmp
 tmp
